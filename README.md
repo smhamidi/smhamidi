@@ -6,6 +6,8 @@
 <!-- README Title -->
 <h1 align="center">Seyyed Mohammad Hamidi</h1>
 
+<p align="center"><a href="https://smhamidi.com/">Academic website · smhamidi.com</a></p>
+
 <!-- AboutMe Title -->
 <h3 align="center">A Passionate Control-Science Engineer Who Also ❤️ Programming</h3>
 
